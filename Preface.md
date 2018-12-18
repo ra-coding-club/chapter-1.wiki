@@ -4,7 +4,7 @@ Welcome to this coding club! I'm very excited that you are interested in learnin
 
 # Is this club for me?
 
-With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using the same equipment and software as real developers, because learning by doing is the best kind of learning.
+With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using the same equipment and software as real developers because learning by doing is the best kind of learning.
 
 # Is it going to be boring?
 
@@ -16,12 +16,12 @@ This club will be facilitated by Riyaad Azad, who is a proficient front-end webs
 
 # What can I expect?
 
-Session 1 | Learn HTML
-Session 2 | Learn CSS & JS
-Session 3 | Brainstorm a Project
-Session 4 | Work on Project
-Session 5 | Finalize Project
-Session 6 | Share Project
+* Chapter 1 | Learn HTML5
+* Chapter 2 | Learn CSS3
+* Chapter 3 | Learn JS6
+* Chapter 4 | Project Brainstorming
+* Chapter 5 | Work on Project
+* Chapter 6 | Market (Share) Project
 
 Throughout each session, we will have fun activities meant to help you learn fundamental concepts of front-end website development.
 

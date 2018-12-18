@@ -28,5 +28,3 @@ Throughout each session, we will have fun activities meant to help you learn fun
 ## What will I need?
 
 Aside from being eager to learn and creating a free [GitHub](https://github.com) account, nothing else is needed. Computers will be provided to you.
-
-**Copyright &copy; 2018 Riyaad Azad. Free to copy and distribute as per the [official license on GitHub](https://github.com/ra-coding-club/chapter-1/blob/master/LICENSE). All other rights reserved.** 

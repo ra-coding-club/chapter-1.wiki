@@ -30,7 +30,7 @@ It will definitely be anything but boring. After learning the basics of the basi
 
 This club will be facilitated by Riyaad Azad, who is a proficient front-end website developer, certified Android developer and alumnus of [Al Fatih Academy](http://www.alfatih.org/). He's also fluent in several markup and programming languages, and he loves photography. To learn more about him, check out his personal website at [riyaadazad.github.io](https://riyaadazad.github.io/). You can also [email him](mailto:azad.riyaad@gmail.com).
 
-<img src="https://riyaadazad.github.io/images/screenshot-riyaadazad-github-io.png" alt="Screenshot of my personal website" />
+<a href="https://riyaadazad.github.io/" target="_blank"><img src="https://riyaadazad.github.io/images/screenshot-riyaadazad-github-io.png" alt="Screenshot of my personal website" /></a>
 
 <img src="http://www.furkanzumrut.com/wp-content/uploads/2014/12/android_logo-1.png" alt="Android Logo" height="100px" />
 

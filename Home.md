@@ -6,7 +6,7 @@ Welcome to this coding club! We're very excited that you are interested in learn
 
 # [Is this club for me?](https://youtu.be/78-RllzwDHo)
 
-With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using the same equipment and software as real developers because learning by doing is the best kind of learning.
+With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using an industry-standard workflow and the same equipment and software as real developers because learning by doing is the best kind of learning.
 
 <img src="https://studyguide.itu.dk/~/media/studyguide/student-life/facilities-at-itu/it-facilities/github/github_logo.png?h=248&w=573&la=en" alt="GitHub Banner Logo" width="200px" />
 

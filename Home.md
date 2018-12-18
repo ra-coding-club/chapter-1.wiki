@@ -1,10 +1,20 @@
 # Welcome!
 
-Welcome to this coding club! I'm very excited that you are interested in learning website fundamentals.
+Welcome to this coding club! We're very excited that you are interested in learning website fundamentals.
+
+<img src="https://media1.tenor.com/images/ea9df861113fecec5bb17bf1faa0124e/tenor.gif?itemid=3950966" alt="Penguin Waving GIF" />
 
 # [Is this club for me?](https://youtu.be/78-RllzwDHo)
 
 With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using the same equipment and software as real developers because learning by doing is the best kind of learning.
+
+<img src="https://studyguide.itu.dk/~/media/studyguide/student-life/facilities-at-itu/it-facilities/github/github_logo.png?h=248&w=573&la=en" alt="GitHub Banner Logo" width="100px" />
+
+<img src="https://cdn-images-1.medium.com/max/1600/1*QoR3rxWIbnf5wmF_IuAHqQ.png" alt="Git Banner Logo" width="100px" />
+
+<img src="http://talk.jekyllrb.com/uploads/jekyllrb/original/1X/4f9bd5334246d33651e846aed812280fbff586ba.png" alt="Jekyll Banner Logo" width="100px" />
+
+<img src="https://0ebdc219a6018a0b4949-5cd5d2f3f64eaf0eb4e05aee819f5378.ssl.cf5.rackcdn.com/workflows/deploy-to-github-pages/cover-deploy-to-github-pages.png" alt="GitHub Pages Banner Logo" width="100px" />
 
 # Is it going to be boring?
 

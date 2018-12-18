@@ -29,4 +29,4 @@ Throughout each session, we will have fun activities meant to help you learn fun
 
 Aside from being eager to learn and creating a free [GitHub](https://github.com) account, nothing else is needed. Computers will be provided to you.
 
-<a href="https://github.com/" target="_blank"><img src="https://cdn-images-1.medium.com/max/1600/1*9cs3WV8cx6EMADwzoVmmug.png" alt="Screenshot of the GitHub.com Homepage" /></a>
+<a href="https://github.com/" target="blank"><img src="https://cdn-images-1.medium.com/max/1600/1*9cs3WV8cx6EMADwzoVmmug.png" alt="Screenshot of the GitHub.com Homepage" /></a>

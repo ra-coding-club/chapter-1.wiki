@@ -8,21 +8,41 @@ Welcome to this coding club! We're very excited that you are interested in learn
 
 With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using the same equipment and software as real developers because learning by doing is the best kind of learning.
 
-<img src="https://studyguide.itu.dk/~/media/studyguide/student-life/facilities-at-itu/it-facilities/github/github_logo.png?h=248&w=573&la=en" alt="GitHub Banner Logo" width="100px" />
+<img src="https://studyguide.itu.dk/~/media/studyguide/student-life/facilities-at-itu/it-facilities/github/github_logo.png?h=248&w=573&la=en" alt="GitHub Banner Logo" width="200px" />
 
-<img src="https://cdn-images-1.medium.com/max/1600/1*QoR3rxWIbnf5wmF_IuAHqQ.png" alt="Git Banner Logo" width="100px" />
+<img src="https://cdn-images-1.medium.com/max/1600/1*QoR3rxWIbnf5wmF_IuAHqQ.png" alt="Git Banner Logo" width="200px" />
 
-<img src="http://talk.jekyllrb.com/uploads/jekyllrb/original/1X/4f9bd5334246d33651e846aed812280fbff586ba.png" alt="Jekyll Banner Logo" width="100px" />
+<img src="http://talk.jekyllrb.com/uploads/jekyllrb/original/1X/4f9bd5334246d33651e846aed812280fbff586ba.png" alt="Jekyll Banner Logo" width="200px" />
 
-<img src="https://0ebdc219a6018a0b4949-5cd5d2f3f64eaf0eb4e05aee819f5378.ssl.cf5.rackcdn.com/workflows/deploy-to-github-pages/cover-deploy-to-github-pages.png" alt="GitHub Pages Banner Logo" width="100px" />
+<img src="https://0ebdc219a6018a0b4949-5cd5d2f3f64eaf0eb4e05aee819f5378.ssl.cf5.rackcdn.com/workflows/deploy-to-github-pages/cover-deploy-to-github-pages.png" alt="GitHub Pages Banner Logo" width="200px" />
 
 # Is it going to be boring?
 
 It will definitely be anything but boring. After learning the basics of the basics, you'll reinforce your newfound skills by playing fun coding games. Plus, you'll leave with a final, shareable website project that you can show off to your friends!
 
+<img src="https://cdn-images-1.medium.com/max/1200/1*Otx7CXIY9eh0Sxlp54olxA.png" alt="Codepen Logo" width="200px" />
+
+<img src="https://codesandbox.io/static/img/banner.png" alt="Codesandbox Logo" width="200px" />
+
+<img src="http://www.dungeonsanddevelopers.com/img/logo.png" alt="Dungeons and Developers Logo" width="200px" />
+
 # Who's teaching me?
 
 This club will be facilitated by Riyaad Azad, who is a proficient front-end website developer, certified Android developer and alumnus of [Al Fatih Academy](http://www.alfatih.org/). He's also fluent in several markup and programming languages, and he loves photography. To learn more about him, check out his personal website at [riyaadazad.github.io](https://riyaadazad.github.io/). You can also [email him](mailto:azad.riyaad@gmail.com).
+
+<img src="https://riyaadazad.github.io/images/screenshot-riyaadazad-github-io.png" alt="Screenshot of my personal website" />
+
+<img src="http://www.furkanzumrut.com/wp-content/uploads/2014/12/android_logo-1.png" alt="Android Logo" height="100px" />
+
+<img src="https://usercontent2.hubstatic.com/14021517.png" alt="HTML, CSS, and JS Unofficial Logos" height="100px" />
+
+<img src="https://logos-download.com/wp-content/uploads/2016/10/Kotlin_logo_wordmark.png" alt="Kotlin Logo" height="100px" />
+
+<img src="https://www.vectorlogo.zone/logos/java/java-card.png" alt="Java Logo" height="100px" />
+
+<img src="https://www.python.org/static/community_logos/python-logo-generic.svg" alt="Python Logo" height="100px" />
+
+<img src="https://1.bp.blogspot.com/-4zdy73NO8ew/UU27FmtMPNI/AAAAAAAAFWI/9mMsPLHkRwQwG_cyWDdV1_XWEsPjpzX3wCPcB/s1600/logo.gif" alt="Ruby Logo" height="100px" />
 
 # What can I expect?
 

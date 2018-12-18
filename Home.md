@@ -2,7 +2,7 @@
 
 Welcome to this coding club! I'm very excited that you are interested in learning website fundamentals.
 
-# Is this club for me?
+# [Is this club for me?](https://youtu.be/78-RllzwDHo)
 
 With its unique kid-friendly curriculum, this club has been curated for middle schoolers. It's great for visual learners who want to type real code (rather than drag-and-drop block code). You'll be using the same equipment and software as real developers because learning by doing is the best kind of learning.
 
